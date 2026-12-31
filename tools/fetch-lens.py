@@ -33,7 +33,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-REPO = "https://github.com/netbob/The-Shattered-Lens.git"
+REPO = "https://github.com/netbob/The-Astraea-Ledger.git"
 ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / "_lens"
 TMP = ROOT / ".lens-clone"
